@@ -1,0 +1,31 @@
+{
+  "repo_notes": [
+    {
+      "content": "This repository follows Spec-Driven Development (SDD). All feature specifications live in specs/ directory with subdirectories for each feature. The memory/constitution.md file contains our architectural principles that govern all development. When documenting this codebase, prioritize explaining how specs/ maps to actual implementation and highlight the relationship between specifications and code.",
+      "author": "Engineering Team"
+    },
+    {
+      "content": "Key SDD directories: specs/ contains feature specifications (spec.md), implementation plans (plan.md), and task lists (tasks.md). The contracts/ subdirectories contain API specifications. The memory/ directory contains our constitution. These should be prominently featured in the wiki to help developers understand our development process.",
+      "author": "Engineering Team"
+    }
+  ],
+  "pages": [
+    {
+      "title": "SDD Overview",
+      "purpose": "Explain how this repository uses Spec-Driven Development, the workflow phases (spec → plan → tasks → implementation), and how to contribute following SDD principles"
+    },
+    {
+      "title": "Feature Specifications",
+      "purpose": "Document the specs/ directory structure, list all feature specifications, and explain how to create new specs using our templates"
+    },
+    {
+      "title": "Architectural Constitution",
+      "purpose": "Explain the principles in memory/constitution.md including test-first development, simplicity gates, and anti-abstraction rules, with examples of how they guide development decisions"
+    },
+    {
+      "title": "Implementation Plans",
+      "purpose": "Document how technical implementation plans in specs/*/plan.md translate requirements into architecture, technology choices, and implementation phases"
+    }
+  ],
+  "_notes": "Save this file as .devin/wiki.json in your repository root. This steers DeepWiki to prominently feature your SDD artifacts. Adjust the pages array to match your repository's specific needs. Remember that if you provide pages, DeepWiki will generate ONLY those pages, so include all important pages."
+}
