@@ -43,36 +43,31 @@ See the main guide for detailed setup instructions.
 
 ## Quick Start
 
-### For Organizations Starting Fresh (like your organization)
+### For Organizations Starting Fresh
 
-1. **Fork spec-kit**
-   ```bash
-   # Fork https://github.com/github/spec-kit to your organization
-   ```
-
-2. **Set up Devin Knowledge**
+1. **Set up Devin Knowledge**
    - Go to Devin Settings > Knowledge
    - Create a new Knowledge item using `example-knowledge.json` as a template
    - Pin to all repos where you want SDD
 
-3. **Create Playbooks**
+2. **Create Playbooks**
    - Go to Devin Settings > Playbooks
    - Create four playbooks using the files in `playbooks/` directory
    - Share with your organization
 
-4. **Set up pilot repositories**
-   - Create `memory/constitution.md` (adapt from spec-kit)
+3. **Set up pilot repositories**
+   - Create `memory/constitution.md` with your team's governing principles
    - Create `specs/template/` with spec.md and plan.md templates
    - Add `.devin/wiki.json` using `example-wiki-json.json`
    - Add `docs/sdd-overview.md` explaining your SDD process
 
-5. **Run your first SDD cycle**
+4. **Run your first SDD cycle**
    - Start a Devin session with "SDD: Create Feature Specification" playbook
    - Provide a feature description
    - Review the spec PR
    - Continue through plan, tasks, and implementation phases
 
-### For Organizations with Partial SDD (like your organization)
+### For Organizations with Existing Specification Practices
 
 1. **Inventory existing artifacts**
    - List all protocol docs, API specs, codegen scripts
@@ -112,8 +107,8 @@ Comprehensive guide covering:
 - Troubleshooting and best practices
 
 This file can be:
-- Added to devin-docs as a product guide
-- Converted to plain markdown for sharing with customers
+- Used as a product guide or reference document
+- Converted to plain markdown for sharing across your organization
 - Used as internal documentation
 
 ### Playbooks
@@ -132,7 +127,7 @@ To use:
 4. Share with your organization
 
 ### AGENTS-devin-section.md
-Add this section to your spec-kit fork's AGENTS.md to document how Devin integrates with SDD. This helps teams understand:
+Add this section to your project's AGENTS.md to document how Devin integrates with SDD. This helps teams understand:
 - How Devin differs from CLI-based agents
 - Which playbooks to use for each phase
 - Best practices for working with Devin
@@ -152,7 +147,7 @@ Template for implementation PRs that enforces links to spec/plan/tasks and const
 ## Implementation Checklist
 
 ### Phase 1: Setup (Week 1)
-- [ ] Fork spec-kit to your organization
+- [ ] Establish your project constitution (governing principles)
 - [ ] Adapt constitution for your stack
 - [ ] Create Devin Knowledge items
 - [ ] Create four SDD playbooks in Devin
@@ -179,14 +174,13 @@ Template for implementation PRs that enforces links to spec/plan/tasks and const
 - [ ] Train additional teams
 - [ ] Establish metrics (cycle time, bug rates, etc.)
 - [ ] Share success stories
-- [ ] Contribute improvements back to spec-kit
+- [ ] Contribute improvements back to the SDD community
 
 ## Support
 
 For questions or issues:
 - Review the main guide's Troubleshooting section
-- Consult the spec-kit repository: https://github.com/github/spec-kit
-- Contact your Devin customer success team
+- Contact your Cognition customer success team
 - Share feedback to improve this package
 
 ## Contributing
@@ -199,5 +193,5 @@ As you implement SDD with Devin:
 
 ## Version
 
-Version 1.0 - November 2025
-Based on spec-kit methodology adapted for Devin workflows
+Version 2.0 - February 2026
+Based on Spec-Driven Design methodology adapted for Devin workflows

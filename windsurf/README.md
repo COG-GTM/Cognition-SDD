@@ -150,8 +150,8 @@ The `specs/example-task-tracker-api/` directory contains a completed spec that d
 
 The reference implementation includes:
 - 6 completed spec tasks
-- 49 tests (all passing)
-- 95%+ code coverage
+- 77 tests (all passing)
+- 98%+ code coverage
 - Full traceability from requirements → design → tasks → tests → code
 
 ## Customizing for Your Team

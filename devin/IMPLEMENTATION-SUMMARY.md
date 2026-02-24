@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-This package provides a complete implementation guide for adopting Spec-Driven Development (SDD) methodology with Devin. It's designed for both organizations starting fresh (like your organization) and those migrating from partial SDD practices (like your organization).
+This package provides a complete implementation guide for adopting Spec-Driven Development (SDD) methodology with Devin. It's designed for both organizations starting fresh and those migrating from existing specification practices.
 
 ## What is Spec-Driven Development?
 
@@ -63,7 +63,7 @@ Since spec-kit natively supports Windsurf and Cognition owns both tools:
 
 ### 1. Comprehensive Guide
 - **spec-driven-development-standalone.md** - Complete implementation guide (30+ pages)
-- Can be shared with customers, added to internal docs, or integrated into devin-docs
+- Can be shared across your organization or used as internal documentation
 
 ### 2. Four Ready-to-Use Playbooks
 Located in `playbooks/` directory:
@@ -134,10 +134,10 @@ Located in `playbooks/` directory:
 
 ## Implementation Paths
 
-### For Organizations Starting Fresh (your organization)
+### For Organizations Starting Fresh
 
 **Week 1: Setup**
-1. Fork github/spec-kit to your organization
+1. Establish your project constitution (governing principles)
 2. Adapt memory/constitution.md for your stack
 3. Create Devin Knowledge items (use example-knowledge.json)
 4. Create four SDD playbooks in Devin (use files in playbooks/)
@@ -164,9 +164,9 @@ Located in `playbooks/` directory:
 2. Train additional teams
 3. Establish metrics (cycle time, bug rates)
 4. Share success stories
-5. Contribute improvements back to spec-kit
+5. Contribute improvements back to the SDD community
 
-### For Organizations with Partial SDD (your organization)
+### For Organizations with Existing Specification Practices
 
 **Step 1: Inventory (Week 1)**
 - List all existing specification artifacts:
@@ -285,7 +285,7 @@ Located in `playbooks/` directory:
 ### Immediate Actions (This Week)
 1. Review the comprehensive guide (spec-driven-development-standalone.md)
 2. Decide on pilot scope (which repos/teams)
-3. Fork spec-kit if starting fresh
+3. Establish project constitution
 4. Schedule kickoff meeting with pilot team
 
 ### Short-Term Actions (Next 2 Weeks)
@@ -315,7 +315,6 @@ Located in `playbooks/` directory:
 - Quick start guides for different scenarios
 
 ### External Resources
-- [GitHub spec-kit repository](https://github.com/github/spec-kit)
 - [Devin Documentation](https://docs.devin.ai)
 - [Devin Knowledge Guide](https://docs.devin.ai/product-guides/knowledge)
 - [Devin Playbooks Guide](https://docs.devin.ai/product-guides/creating-playbooks)
@@ -328,12 +327,6 @@ Located in `playbooks/` directory:
 
 ## Important Notes
 
-### About the Windsurf Reddit Post
-Note: We attempted to access the Windsurf SDD Reddit post but were blocked by Reddit's security. This guidance is based on spec-kit's documented practices and Devin's capabilities, not Windsurf-specific implementations.
-
-### About the spec-kit CLI
-The `specify` CLI tool can bootstrap SDD structure, but it may not be available in all Devin VM environments. This package provides manual setup instructions as an alternative.
-
 ### Customization
 All templates and examples should be adapted to your organization's:
 - Technology stack and frameworks
@@ -343,9 +336,9 @@ All templates and examples should be adapted to your organization's:
 
 ## Version History
 
-**Version 1.0 - November 2025**
-- Initial release
-- Based on spec-kit methodology
+**Version 2.0 - February 2026**
+- Updated for broader adoption
+- Based on Spec-Driven Design methodology
 - Adapted for Devin workflows
 - Includes comprehensive guide and four playbooks
 - Covers both greenfield and migration scenarios
