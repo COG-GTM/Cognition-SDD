@@ -1,0 +1,38 @@
+name: express-ts CI
+
+on:
+  push:
+    paths:
+      - "express-ts/**"
+      - ".github/workflows/express-ts-ci.yml"
+  pull_request:
+    paths:
+      - "express-ts/**"
+      - ".github/workflows/express-ts-ci.yml"
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: express-ts
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: express-ts/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build (tsc)
+        run: npm run build
+
+      - name: Test
+        run: npm test
