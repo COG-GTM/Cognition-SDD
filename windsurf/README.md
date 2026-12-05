@@ -25,8 +25,8 @@ Traditional AI-assisted coding often produces inconsistent results because each 
 ```bash
 git clone https://github.com/COG-GTM/Cognition-SDD.git
 cd Cognition-SDD/windsurf   # or the directory you copied windsurf/ into
-python3 -m venv .venv
-source .venv/bin/activate
+python3 -m venv .venv          # on Windows: python -m venv .venv
+source .venv/bin/activate      # on Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 ```
 
