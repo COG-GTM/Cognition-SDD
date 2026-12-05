@@ -91,7 +91,7 @@ Have everyone run:
 
 ```bash
 cd windsurf/
-python -m venv .venv
+python3 -m venv .venv   # needs python3-venv on Debian/Ubuntu; on Windows: python -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 pytest

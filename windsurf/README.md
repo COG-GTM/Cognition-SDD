@@ -16,16 +16,16 @@ Traditional AI-assisted coding often produces inconsistent results because each 
 
 ### Prerequisites
 
-- Python 3.11+
+- Python 3.11+ with the `venv` module (on Debian/Ubuntu: `sudo apt install python3-venv`)
 - Windsurf IDE
 - Git
 
 ### Setup
 
 ```bash
-git clone <repository-url>
-cd windsurf-sdd-starter
-python -m venv .venv
+git clone https://github.com/COG-GTM/Cognition-SDD.git
+cd Cognition-SDD/windsurf   # or the directory you copied windsurf/ into
+python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 ```
@@ -42,7 +42,7 @@ pytest
 uvicorn src.main:app --reload
 ```
 
-Visit http://localhost:8000/docs for interactive API documentation.
+Visit http://localhost:8000/docs for interactive API documentation. The task endpoints are under `/api/v1/tasks`.
 
 ### Open in Windsurf
 

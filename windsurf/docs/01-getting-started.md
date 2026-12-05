@@ -4,7 +4,7 @@ This guide walks you through setting up the Windsurf SDD Starter Kit and running
 
 ## Prerequisites
 
-- Python 3.11+
+- Python 3.11+ with the `venv` module (on Debian/Ubuntu: `sudo apt install python3-venv`)
 - Windsurf IDE (with Cascade enabled)
 - Git
 
@@ -13,14 +13,14 @@ This guide walks you through setting up the Windsurf SDD Starter Kit and running
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd windsurf-sdd-starter
+git clone https://github.com/COG-GTM/Cognition-SDD.git
+cd Cognition-SDD/windsurf   # or the directory you copied windsurf/ into
 ```
 
 ### 2. Create a Virtual Environment
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv      # on Windows: python -m venv .venv
 source .venv/bin/activate  # macOS/Linux
 # or
 .venv\Scripts\activate     # Windows
@@ -48,7 +48,7 @@ You should see all tests passing. This confirms the reference implementation is 
 uvicorn src.main:app --reload
 ```
 
-Visit http://localhost:8000/docs to see the interactive API documentation.
+Visit http://localhost:8000/docs to see the interactive API documentation. The task endpoints are under `/api/v1/tasks`.
 
 ## Open in Windsurf
 
