@@ -76,7 +76,7 @@ Try creating a new feature spec using Cascade:
 ## Understanding the Project Structure
 
 ```
-windsurf-sdd-starter/
+windsurf/
 ├── .windsurf/              # Windsurf configuration
 │   ├── rules/              # Standards Cascade follows automatically
 │   ├── workflows/          # Reusable automation workflows

@@ -51,7 +51,7 @@ Open the project directory in Windsurf. Cascade will automatically load all rule
 ## Repository Structure
 
 ```
-windsurf-sdd-starter/
+windsurf/
 ├── .windsurf/                    # Windsurf configuration (auto-loaded by Cascade)
 │   ├── rules/                    # Team coding standards
 │   │   ├── code-standards.md     # General code quality rules
